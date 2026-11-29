@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T20:06:29.329Z",
-  "kp": 3.67,
+  "generatedAt": "2026-11-29T03:55:18.971Z",
+  "kp": 3,
   "rScale": 0,
   "sScale": 0,
   "gScale": 0,
-  "windSpeed": 558,
+  "windSpeed": 468,
   "bz": -3,
-  "bt": 5,
-  "sampledAt": "2026-11-28T20:01:00Z"
+  "bt": 4,
+  "sampledAt": "2026-11-29T03:50:00Z"
 }
