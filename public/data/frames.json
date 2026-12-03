@@ -132,15 +132,35 @@
     ]
   },
   "curiosity": {
-    "sol": 5091,
-    "instrument": "NAV_LEFT_B",
-    "capturedUtc": "2026-12-02T04:55:44.000Z",
-    "receivedUtc": "2026-12-02T15:31:08.000Z",
-    "file": "/frames/curiosity-5091-nav-left-b-3103f5.jpg",
-    "full": "/frames/curiosity-5091-nav-left-b-3103f5-full.jpg",
-    "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849454946EDR_F1270246NCAM00354M_.JPG",
+    "sol": 5092,
+    "instrument": "NAV_RIGHT_B",
+    "capturedUtc": "2026-12-03T02:10:30.000Z",
+    "receivedUtc": "2026-12-03T06:37:24.000Z",
+    "file": "/frames/curiosity-5092-nav-right-b-80d5c4.jpg",
+    "full": "/frames/curiosity-5092-nav-right-b-80d5c4-full.jpg",
+    "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05092/opgs/edr/ncam/NRB_849531432EDR_S1270246NCAM00567M_.JPG",
     "credit": "NASA/JPL-Caltech/MSSS",
     "recent": [
+      {
+        "file": "/frames/curiosity-5092-nav-right-b-80d5c4.jpg",
+        "full": "/frames/curiosity-5092-nav-right-b-80d5c4-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05092/opgs/edr/ncam/NRB_849531432EDR_S1270246NCAM00567M_.JPG",
+        "instrument": "NAV_RIGHT_B",
+        "capturedUtc": "2026-12-03T02:10:30.000Z",
+        "receivedUtc": "2026-12-03T06:37:24.000Z",
+        "sol": 5092,
+        "score": 55
+      },
+      {
+        "file": "/frames/curiosity-5092-chemcam-rmi-039534.jpg",
+        "full": "/frames/curiosity-5092-chemcam-rmi-039534-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05092/opgs/edr/ccam/CR0_849529810EDR_F1270246CCAM02092M_.JPG",
+        "instrument": "CHEMCAM_RMI",
+        "capturedUtc": "2026-12-03T01:43:29.000Z",
+        "receivedUtc": "2026-12-03T06:15:29.000Z",
+        "sol": 5092,
+        "score": 38
+      },
       {
         "file": "/frames/curiosity-5091-nav-left-b-3103f5.jpg",
         "full": "/frames/curiosity-5091-nav-left-b-3103f5-full.jpg",
@@ -160,16 +180,6 @@
         "receivedUtc": "2026-12-02T16:00:37.000Z",
         "sol": 5091,
         "score": 50
-      },
-      {
-        "file": "/frames/curiosity-5091-chemcam-rmi-7e661d.jpg",
-        "full": "/frames/curiosity-5091-chemcam-rmi-7e661d-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849448102EDR_F1270162CCAM02091M_.JPG",
-        "instrument": "CHEMCAM_RMI",
-        "capturedUtc": "2026-12-02T03:01:40.000Z",
-        "receivedUtc": "2026-12-02T15:35:05.000Z",
-        "sol": 5091,
-        "score": 38
       },
       {
         "file": "/frames/curiosity-5091-rhaz-left-b-b66a69.jpg",
@@ -212,6 +222,26 @@
         "score": 30
       },
       {
+        "file": "/frames/curiosity-5092-nav-right-b-6b58d8.jpg",
+        "full": "/frames/curiosity-5092-nav-right-b-6b58d8-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05092/opgs/edr/ncam/NRB_849531419EDR_S1270246NCAM00567M_.JPG",
+        "instrument": "NAV_RIGHT_B",
+        "capturedUtc": "2026-12-03T02:10:17.000Z",
+        "receivedUtc": "2026-12-03T06:32:33.000Z",
+        "sol": 5092,
+        "score": 55
+      },
+      {
+        "file": "/frames/curiosity-5092-chemcam-rmi-50d137.jpg",
+        "full": "/frames/curiosity-5092-chemcam-rmi-50d137-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05092/opgs/edr/ccam/CR0_849529768EDR_F1270246CCAM02092M_.JPG",
+        "instrument": "CHEMCAM_RMI",
+        "capturedUtc": "2026-12-03T01:42:47.000Z",
+        "receivedUtc": "2026-12-03T06:15:32.000Z",
+        "sol": 5092,
+        "score": 38
+      },
+      {
         "file": "/frames/curiosity-5091-nav-left-b-fcec60.jpg",
         "full": "/frames/curiosity-5091-nav-left-b-fcec60-full.jpg",
         "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849454915EDR_F1270246NCAM00354M_.JPG",
@@ -230,36 +260,6 @@
         "receivedUtc": "2026-12-02T16:00:36.000Z",
         "sol": 5091,
         "score": 50
-      },
-      {
-        "file": "/frames/curiosity-5091-chemcam-rmi-7ee4b2.jpg",
-        "full": "/frames/curiosity-5091-chemcam-rmi-7ee4b2-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849448060EDR_F1270162CCAM02091M_.JPG",
-        "instrument": "CHEMCAM_RMI",
-        "capturedUtc": "2026-12-02T03:00:58.000Z",
-        "receivedUtc": "2026-12-02T15:35:08.000Z",
-        "sol": 5091,
-        "score": 38
-      },
-      {
-        "file": "/frames/curiosity-5091-fhaz-left-b-f12848.jpg",
-        "full": "/frames/curiosity-5091-fhaz-left-b-f12848-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FLB_849450315EDR_F1270162FHAZ00200M_.JPG",
-        "instrument": "FHAZ_LEFT_B",
-        "capturedUtc": "2026-12-02T03:38:33.000Z",
-        "receivedUtc": "2026-12-02T15:40:53.000Z",
-        "sol": 5091,
-        "score": 30
-      },
-      {
-        "file": "/frames/curiosity-5091-nav-left-b-9013e4.jpg",
-        "full": "/frames/curiosity-5091-nav-left-b-9013e4-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849454891EDR_F1270246NCAM00354M_.JPG",
-        "instrument": "NAV_LEFT_B",
-        "capturedUtc": "2026-12-02T04:54:48.000Z",
-        "receivedUtc": "2026-12-02T15:30:53.000Z",
-        "sol": 5091,
-        "score": 55
       }
     ]
   },
