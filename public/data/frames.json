@@ -133,14 +133,24 @@
   },
   "curiosity": {
     "sol": 5094,
-    "instrument": "NAV_RIGHT_B",
-    "capturedUtc": "2026-12-05T03:02:28.000Z",
-    "receivedUtc": "2026-12-05T05:31:16.000Z",
-    "file": "/frames/curiosity-5094-nav-right-b-f45ba9.jpg",
-    "full": "/frames/curiosity-5094-nav-right-b-f45ba9-full.jpg",
-    "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707348EDR_M1270468NCAM00579M_.JPG",
+    "instrument": "MAHLI",
+    "capturedUtc": "2026-12-05T13:24:17.000Z",
+    "receivedUtc": "2026-12-06T01:00:43.000Z",
+    "file": "/frames/curiosity-5094-mahli-fdbad3.jpg",
+    "full": "/frames/curiosity-5094-mahli-fdbad3-full.jpg",
+    "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
     "credit": "NASA/JPL-Caltech/MSSS",
     "recent": [
+      {
+        "file": "/frames/curiosity-5094-mahli-fdbad3.jpg",
+        "full": "/frames/curiosity-5094-mahli-fdbad3-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
+        "instrument": "MAHLI",
+        "capturedUtc": "2026-12-05T13:24:17.000Z",
+        "receivedUtc": "2026-12-06T01:00:43.000Z",
+        "sol": 5094,
+        "score": 50
+      },
       {
         "file": "/frames/curiosity-5094-nav-right-b-f45ba9.jpg",
         "full": "/frames/curiosity-5094-nav-right-b-f45ba9-full.jpg",
@@ -150,6 +160,46 @@
         "receivedUtc": "2026-12-05T05:31:16.000Z",
         "sol": 5094,
         "score": 45
+      },
+      {
+        "file": "/frames/curiosity-5094-rhaz-left-b-5bb8ce.jpg",
+        "full": "/frames/curiosity-5094-rhaz-left-b-5bb8ce-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RLB_849727345EDR_F1270468RHAZ00337M_.JPG",
+        "instrument": "RHAZ_LEFT_B",
+        "capturedUtc": "2026-12-05T08:35:45.000Z",
+        "receivedUtc": "2026-12-06T00:57:14.000Z",
+        "sol": 5094,
+        "score": 30
+      },
+      {
+        "file": "/frames/curiosity-5094-rhaz-right-b-4d69cd.jpg",
+        "full": "/frames/curiosity-5094-rhaz-right-b-4d69cd-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RRB_849727345EDR_F1270468RHAZ00337M_.JPG",
+        "instrument": "RHAZ_RIGHT_B",
+        "capturedUtc": "2026-12-05T08:35:45.000Z",
+        "receivedUtc": "2026-12-06T00:57:16.000Z",
+        "sol": 5094,
+        "score": 30
+      },
+      {
+        "file": "/frames/curiosity-5094-fhaz-right-b-165aa3.jpg",
+        "full": "/frames/curiosity-5094-fhaz-right-b-165aa3-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FRB_849727310EDR_F1270468FHAZ00337M_.JPG",
+        "instrument": "FHAZ_RIGHT_B",
+        "capturedUtc": "2026-12-05T08:35:10.000Z",
+        "receivedUtc": "2026-12-06T00:57:28.000Z",
+        "sol": 5094,
+        "score": 30
+      },
+      {
+        "file": "/frames/curiosity-5094-fhaz-left-b-3f3db8.jpg",
+        "full": "/frames/curiosity-5094-fhaz-left-b-3f3db8-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FLB_849727310EDR_F1270468FHAZ00337M_.JPG",
+        "instrument": "FHAZ_LEFT_B",
+        "capturedUtc": "2026-12-05T08:35:10.000Z",
+        "receivedUtc": "2026-12-06T00:57:16.000Z",
+        "sol": 5094,
+        "score": 30
       },
       {
         "file": "/frames/curiosity-5093-mast-left-9588b0.jpg",
@@ -162,86 +212,6 @@
         "score": 100
       },
       {
-        "file": "/frames/curiosity-5093-nav-left-b-69c776.jpg",
-        "full": "/frames/curiosity-5093-nav-left-b-69c776-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849625723EDR_S1270468NCAM00251M_.JPG",
-        "instrument": "NAV_LEFT_B",
-        "capturedUtc": "2026-12-04T04:22:02.000Z",
-        "receivedUtc": "2026-12-04T05:35:30.000Z",
-        "sol": 5093,
-        "score": 55
-      },
-      {
-        "file": "/frames/curiosity-5093-mahli-9443fc.jpg",
-        "full": "/frames/curiosity-5093-mahli-9443fc-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900289S00_DXXX.jpg",
-        "instrument": "MAHLI",
-        "capturedUtc": "2026-12-04T03:31:32.000Z",
-        "receivedUtc": "2026-12-04T18:00:08.000Z",
-        "sol": 5093,
-        "score": 50
-      },
-      {
-        "file": "/frames/curiosity-5093-chemcam-rmi-f5581d.jpg",
-        "full": "/frames/curiosity-5093-chemcam-rmi-f5581d-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
-        "instrument": "CHEMCAM_RMI",
-        "capturedUtc": "2026-12-04T01:38:36.000Z",
-        "receivedUtc": "2026-12-04T05:35:49.000Z",
-        "sol": 5093,
-        "score": 38
-      },
-      {
-        "file": "/frames/curiosity-5093-rhaz-left-b-0fe8c7.jpg",
-        "full": "/frames/curiosity-5093-rhaz-left-b-0fe8c7-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RLB_849624263EDR_S1270468RHAZ00303M_.JPG",
-        "instrument": "RHAZ_LEFT_B",
-        "capturedUtc": "2026-12-04T03:57:42.000Z",
-        "receivedUtc": "2026-12-04T05:33:18.000Z",
-        "sol": 5093,
-        "score": 30
-      },
-      {
-        "file": "/frames/curiosity-5093-rhaz-right-b-7fa44c.jpg",
-        "full": "/frames/curiosity-5093-rhaz-right-b-7fa44c-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RRB_849624263EDR_S1270468RHAZ00303M_.JPG",
-        "instrument": "RHAZ_RIGHT_B",
-        "capturedUtc": "2026-12-04T03:57:42.000Z",
-        "receivedUtc": "2026-12-04T05:33:17.000Z",
-        "sol": 5093,
-        "score": 30
-      },
-      {
-        "file": "/frames/curiosity-5093-fhaz-right-b-e62755.jpg",
-        "full": "/frames/curiosity-5093-fhaz-right-b-e62755-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
-        "instrument": "FHAZ_RIGHT_B",
-        "capturedUtc": "2026-12-04T03:55:59.000Z",
-        "receivedUtc": "2026-12-04T05:31:23.000Z",
-        "sol": 5093,
-        "score": 30
-      },
-      {
-        "file": "/frames/curiosity-5093-fhaz-left-b-8f79a5.jpg",
-        "full": "/frames/curiosity-5093-fhaz-left-b-8f79a5-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
-        "instrument": "FHAZ_LEFT_B",
-        "capturedUtc": "2026-12-04T03:55:59.000Z",
-        "receivedUtc": "2026-12-04T05:31:17.000Z",
-        "sol": 5093,
-        "score": 30
-      },
-      {
-        "file": "/frames/curiosity-5093-mardi-556add.jpg",
-        "full": "/frames/curiosity-5093-mardi-556add-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
-        "instrument": "MARDI",
-        "capturedUtc": "2026-12-04T09:25:09.000Z",
-        "receivedUtc": "2026-12-05T18:00:03.000Z",
-        "sol": 5093,
-        "score": 15
-      },
-      {
         "file": "/frames/curiosity-5093-mast-right-f36b4f.jpg",
         "full": "/frames/curiosity-5093-mast-right-f36b4f-full.jpg",
         "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103580042602827C00_DXXX.jpg",
@@ -252,6 +222,16 @@
         "score": 10
       },
       {
+        "file": "/frames/curiosity-5094-mahli-e3c4d7.jpg",
+        "full": "/frames/curiosity-5094-mahli-e3c4d7-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900364C00_DXXX.jpg",
+        "instrument": "MAHLI",
+        "capturedUtc": "2026-12-05T13:22:28.000Z",
+        "receivedUtc": "2026-12-06T01:30:04.000Z",
+        "sol": 5094,
+        "score": 50
+      },
+      {
         "file": "/frames/curiosity-5093-mast-left-e72cac.jpg",
         "full": "/frames/curiosity-5093-mast-left-e72cac-full.jpg",
         "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103560081207930E01_DXXX.jpg",
@@ -260,18 +240,46 @@
         "receivedUtc": "2026-12-05T06:00:35.000Z",
         "sol": 5093,
         "score": 100
+      },
+      {
+        "file": "/frames/curiosity-5093-mast-right-82d414.jpg",
+        "full": "/frames/curiosity-5093-mast-right-82d414-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103580032602826C00_DXXX.jpg",
+        "instrument": "MAST_RIGHT",
+        "capturedUtc": "2026-12-04T05:13:50.000Z",
+        "receivedUtc": "2026-12-05T18:00:12.000Z",
+        "sol": 5093,
+        "score": 10
+      },
+      {
+        "file": "/frames/curiosity-5094-mahli-55d395.jpg",
+        "full": "/frames/curiosity-5094-mahli-55d395-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120011900363C00_DXXX.jpg",
+        "instrument": "MAHLI",
+        "capturedUtc": "2026-12-05T13:20:43.000Z",
+        "receivedUtc": "2026-12-06T01:00:41.000Z",
+        "sol": 5094,
+        "score": 50
       }
     ]
   },
   "dscovr": {
     "sol": null,
     "instrument": "EPIC",
-    "capturedUtc": "2026-12-03T19:52:08.000Z",
-    "file": "/frames/dscovr-x-epic-1641a5.jpg",
-    "full": "/frames/dscovr-x-epic-1641a5-full.jpg",
-    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/png/epic_1b_20261203195657.png",
+    "capturedUtc": "2026-12-03T21:40:10.000Z",
+    "file": "/frames/dscovr-x-epic-313b36.jpg",
+    "full": "/frames/dscovr-x-epic-313b36-full.jpg",
+    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/png/epic_1b_20261203214459.png",
     "credit": "NASA / NOAA / DSCOVR EPIC",
     "recent": [
+      {
+        "file": "/frames/dscovr-x-epic-313b36.jpg",
+        "full": "/frames/dscovr-x-epic-313b36-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/png/epic_1b_20261203214459.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-03T21:40:10.000Z",
+        "sol": null
+      },
       {
         "file": "/frames/dscovr-x-epic-1641a5.jpg",
         "full": "/frames/dscovr-x-epic-1641a5-full.jpg",
