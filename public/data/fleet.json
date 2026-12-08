@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:38:00.076Z",
+  "generatedAt": "2026-12-08T23:33:40.309Z",
   "craft": [
     {
       "id": "perseverance",
@@ -43,7 +43,7 @@
     {
       "id": "jwst",
       "heliocentricAu": 0.996244,
-      "eclipticLonDeg": 75.576,
+      "eclipticLonDeg": 75.5761,
       "heliocentricAuNextDay": 0.996126,
       "eclipticLonDegNextDay": 76.5813,
       "eclipticLatDeg": -0.1396,
@@ -55,16 +55,16 @@
     },
     {
       "id": "dscovr",
-      "heliocentricAu": 0.985183,
-      "eclipticLonDeg": 75.5202,
-      "heliocentricAuNextDay": 0.985053,
-      "eclipticLonDegNextDay": 76.5361,
-      "eclipticLatDeg": -0.0034,
-      "eclipticLatDegNextDay": -0.0034,
-      "rangeAu": 0,
-      "rangeAuNextDay": 0,
-      "owltSeconds": 0,
-      "source": "horizons:399"
+      "heliocentricAu": 0.975948,
+      "eclipticLonDeg": 75.5397,
+      "heliocentricAuNextDay": 0.975822,
+      "eclipticLonDegNextDay": 76.5511,
+      "eclipticLatDeg": -0.0329,
+      "eclipticLatDegNextDay": -0.0351,
+      "rangeAu": 0.009255,
+      "rangeAuNextDay": 0.009251,
+      "owltSeconds": 4.618,
+      "source": "horizons:-78"
     },
     {
       "id": "yutu-2",
@@ -81,15 +81,15 @@
     },
     {
       "id": "bepicolombo",
-      "heliocentricAu": 0.430535,
-      "eclipticLonDeg": 210.0821,
-      "heliocentricAuNextDay": 0.434675,
-      "eclipticLonDegNextDay": 213.2645,
-      "eclipticLatDeg": 2.1978,
-      "eclipticLatDegNextDay": 1.8309,
-      "rangeAu": 1.32316,
-      "rangeAuNextDay": 1.335094,
-      "owltSeconds": 660.263,
+      "heliocentricAu": 0.43052,
+      "eclipticLonDeg": 210.0795,
+      "heliocentricAuNextDay": 0.434704,
+      "eclipticLonDegNextDay": 213.2681,
+      "eclipticLatDeg": 2.1948,
+      "eclipticLatDegNextDay": 1.8286,
+      "rangeAu": 1.323137,
+      "rangeAuNextDay": 1.335134,
+      "owltSeconds": 660.252,
       "source": "horizons:-121"
     },
     {
