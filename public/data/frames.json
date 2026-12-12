@@ -266,50 +266,106 @@
   "dscovr": {
     "sol": null,
     "instrument": "EPIC",
-    "capturedUtc": "2026-12-09T07:25:12.000Z",
-    "file": "/frames/dscovr-x-epic-dbb5e7.jpg",
-    "full": "/frames/dscovr-x-epic-dbb5e7-full.jpg",
-    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209073000.png",
+    "capturedUtc": "2026-12-10T21:40:12.000Z",
+    "file": "/frames/dscovr-x-epic-a6d568.jpg",
+    "full": "/frames/dscovr-x-epic-a6d568-full.jpg",
+    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210214500.png",
     "credit": "NASA / NOAA / DSCOVR EPIC",
     "recent": [
       {
-        "file": "/frames/dscovr-x-epic-dbb5e7.jpg",
-        "full": "/frames/dscovr-x-epic-dbb5e7-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209073000.png",
+        "file": "/frames/dscovr-x-epic-a6d568.jpg",
+        "full": "/frames/dscovr-x-epic-a6d568-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210214500.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-09T07:25:12.000Z",
+        "capturedUtc": "2026-12-10T21:40:12.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-b01061.jpg",
-        "full": "/frames/dscovr-x-epic-b01061-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209054158.png",
+        "file": "/frames/dscovr-x-epic-3fd693.jpg",
+        "full": "/frames/dscovr-x-epic-3fd693-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210195658.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-09T05:37:10.000Z",
+        "capturedUtc": "2026-12-10T19:52:09.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-dd328f.jpg",
-        "full": "/frames/dscovr-x-epic-dd328f-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209035356.png",
+        "file": "/frames/dscovr-x-epic-0b4697.jpg",
+        "full": "/frames/dscovr-x-epic-0b4697-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210180855.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-09T03:49:07.000Z",
+        "capturedUtc": "2026-12-10T18:04:06.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-876a01.jpg",
-        "full": "/frames/dscovr-x-epic-876a01-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209020553.png",
+        "file": "/frames/dscovr-x-epic-4c22dc.jpg",
+        "full": "/frames/dscovr-x-epic-4c22dc-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210162053.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-09T02:01:05.000Z",
+        "capturedUtc": "2026-12-10T16:16:04.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-0ca928.jpg",
-        "full": "/frames/dscovr-x-epic-0ca928-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209001751.png",
+        "file": "/frames/dscovr-x-epic-50be91.jpg",
+        "full": "/frames/dscovr-x-epic-50be91-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210143250.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-09T00:13:03.000Z",
+        "capturedUtc": "2026-12-10T14:28:01.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-ff3725.jpg",
+        "full": "/frames/dscovr-x-epic-ff3725-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210124447.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T12:39:58.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-41d480.jpg",
+        "full": "/frames/dscovr-x-epic-41d480-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210105644.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T10:51:55.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-a2f178.jpg",
+        "full": "/frames/dscovr-x-epic-a2f178-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210090842.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T09:03:53.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-64a72c.jpg",
+        "full": "/frames/dscovr-x-epic-64a72c-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210072040.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T07:15:51.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-a56bf6.jpg",
+        "full": "/frames/dscovr-x-epic-a56bf6-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210053237.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T05:27:49.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-ae65a2.jpg",
+        "full": "/frames/dscovr-x-epic-ae65a2-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210034435.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T03:39:46.000Z",
+        "sol": null
+      },
+      {
+        "file": "/frames/dscovr-x-epic-812b35.jpg",
+        "full": "/frames/dscovr-x-epic-812b35-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210015633.png",
+        "instrument": "EPIC",
+        "capturedUtc": "2026-12-10T01:51:44.000Z",
         "sol": null
       }
     ]
