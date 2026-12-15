@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-12-14T19:39:14.518Z",
+  "generatedAt": "2026-12-15T03:52:01.984Z",
   "planets": [
     {
       "id": "mercury",
       "name": "Mercury",
-      "heliocentricAu": 0.451927,
-      "eclipticLonDeg": 228.3919,
-      "heliocentricAuNextDay": 0.454622,
-      "eclipticLonDegNextDay": 231.2907,
-      "eclipticLatDeg": -0.0116,
-      "eclipticLatDegNextDay": -0.3676
+      "heliocentricAu": 0.454622,
+      "eclipticLonDeg": 231.2907,
+      "heliocentricAuNextDay": 0.457053,
+      "eclipticLonDegNextDay": 234.1573,
+      "eclipticLatDeg": -0.3676,
+      "eclipticLatDegNextDay": -0.7186
     },
     {
       "id": "venus",
       "name": "Venus",
-      "heliocentricAu": 0.71873,
-      "eclipticLonDeg": 112.2458,
-      "heliocentricAuNextDay": 0.718687,
-      "eclipticLonDegNextDay": 113.8677,
-      "eclipticLatDeg": 1.9796,
-      "eclipticLatDegNextDay": 2.0569
+      "heliocentricAu": 0.718687,
+      "eclipticLonDeg": 113.8677,
+      "heliocentricAuNextDay": 0.718647,
+      "eclipticLonDegNextDay": 115.49,
+      "eclipticLatDeg": 2.0569,
+      "eclipticLatDegNextDay": 2.1325
     },
     {
       "id": "earth",
       "name": "Earth",
-      "heliocentricAu": 0.984455,
-      "eclipticLonDeg": 81.6191,
-      "heliocentricAuNextDay": 0.984346,
-      "eclipticLonDegNextDay": 82.6363,
+      "heliocentricAu": 0.984346,
+      "eclipticLonDeg": 82.6363,
+      "heliocentricAuNextDay": 0.984242,
+      "eclipticLonDegNextDay": 83.6536,
       "eclipticLatDeg": -0.0036,
       "eclipticLatDegNextDay": -0.0036
     },
     {
       "id": "moon",
       "name": "Moon",
-      "heliocentricAu": 0.982862,
-      "eclipticLonDeg": 81.4925,
-      "heliocentricAuNextDay": 0.983204,
-      "eclipticLonDegNextDay": 82.4954,
-      "eclipticLatDeg": -0.0052,
-      "eclipticLatDegNextDay": -0.0023
+      "heliocentricAu": 0.983204,
+      "eclipticLonDeg": 82.4954,
+      "heliocentricAuNextDay": 0.983596,
+      "eclipticLonDegNextDay": 83.5041,
+      "eclipticLatDeg": -0.0023,
+      "eclipticLatDegNextDay": 0.0005
     },
     {
       "id": "mars",
       "name": "Mars",
-      "heliocentricAu": 1.63433,
-      "eclipticLonDeg": 120.3881,
-      "heliocentricAuNextDay": 1.635089,
-      "eclipticLonDegNextDay": 120.8416,
-      "eclipticLatDeg": 1.7459,
-      "eclipticLatDegNextDay": 1.7506
+      "heliocentricAu": 1.635089,
+      "eclipticLonDeg": 120.8416,
+      "heliocentricAuNextDay": 1.635841,
+      "eclipticLonDegNextDay": 121.2946,
+      "eclipticLatDeg": 1.7506,
+      "eclipticLatDegNextDay": 1.7552
     },
     {
       "id": "jupiter",
       "name": "Jupiter",
-      "heliocentricAu": 5.330313,
-      "eclipticLonDeg": 137.0051,
-      "heliocentricAuNextDay": 5.330619,
-      "eclipticLonDegNextDay": 137.0841,
-      "eclipticLatDeg": 0.7753,
-      "eclipticLatDegNextDay": 0.7767
+      "heliocentricAu": 5.330619,
+      "eclipticLonDeg": 137.0841,
+      "heliocentricAuNextDay": 5.330925,
+      "eclipticLonDegNextDay": 137.1632,
+      "eclipticLatDeg": 0.7767,
+      "eclipticLatDegNextDay": 0.7782
     },
     {
       "id": "saturn",
       "name": "Saturn",
-      "heliocentricAu": 9.412198,
-      "eclipticLonDeg": 13.3377,
-      "heliocentricAuNextDay": 9.411895,
-      "eclipticLonDegNextDay": 13.372,
-      "eclipticLatDeg": -2.4479,
-      "eclipticLatDegNextDay": -2.4482
+      "heliocentricAu": 9.411895,
+      "eclipticLonDeg": 13.372,
+      "heliocentricAuNextDay": 9.411592,
+      "eclipticLonDegNextDay": 13.4064,
+      "eclipticLatDeg": -2.4482,
+      "eclipticLatDegNextDay": -2.4484
     },
     {
       "id": "uranus",
       "name": "Uranus",
-      "heliocentricAu": 19.427831,
-      "eclipticLonDeg": 63.4999,
-      "heliocentricAuNextDay": 19.427649,
-      "eclipticLonDegNextDay": 63.5114,
-      "eclipticLatDeg": -0.141,
-      "eclipticLatDegNextDay": -0.1409
+      "heliocentricAu": 19.427649,
+      "eclipticLonDeg": 63.5114,
+      "heliocentricAuNextDay": 19.427466,
+      "eclipticLonDegNextDay": 63.5228,
+      "eclipticLatDeg": -0.1409,
+      "eclipticLatDegNextDay": -0.1407
     },
     {
       "id": "neptune",
       "name": "Neptune",
-      "heliocentricAu": 29.876298,
-      "eclipticLonDeg": 3.0964,
-      "heliocentricAuNextDay": 29.876274,
-      "eclipticLonDegNextDay": 3.1024,
-      "eclipticLatDeg": -1.3819,
-      "eclipticLatDegNextDay": -1.382
+      "heliocentricAu": 29.876274,
+      "eclipticLonDeg": 3.1024,
+      "heliocentricAuNextDay": 29.87625,
+      "eclipticLonDegNextDay": 3.1085,
+      "eclipticLatDeg": -1.382,
+      "eclipticLatDegNextDay": -1.3821
     }
   ]
 }
