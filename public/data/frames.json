@@ -1,14 +1,34 @@
 {
   "perseverance": {
     "sol": 2079,
-    "instrument": "SUPERCAM_RMI",
-    "capturedUtc": "2026-12-25T20:26:27.809Z",
-    "receivedUtc": "2026-12-25T23:50:54.000Z",
-    "file": "/frames/perseverance-2079-supercam-rmi-a47f18.jpg",
-    "full": "/frames/perseverance-2079-supercam-rmi-a47f18-full.jpg",
-    "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/scam/LRF_2079_0851500833_285EBY_N0940000SCAM01079_0100I6J01.png",
-    "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+    "instrument": "MCZ_LEFT",
+    "capturedUtc": "2026-12-25T20:31:53.365Z",
+    "receivedUtc": "2026-12-26T04:14:02.000Z",
+    "file": "/frames/perseverance-2079-mcz-left-2426d1.jpg",
+    "full": "/frames/perseverance-2079-mcz-left-2426d1-full.jpg",
+    "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZL0_2079_0851501143_331EBY_N0940000ZCAM10080_1100LMJ01.png",
+    "credit": "NASA/JPL-Caltech/ASU",
     "recent": [
+      {
+        "file": "/frames/perseverance-2079-mcz-left-2426d1.jpg",
+        "full": "/frames/perseverance-2079-mcz-left-2426d1-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZL0_2079_0851501143_331EBY_N0940000ZCAM10080_1100LMJ01.png",
+        "instrument": "MCZ_LEFT",
+        "capturedUtc": "2026-12-25T20:31:53.365Z",
+        "receivedUtc": "2026-12-26T04:14:02.000Z",
+        "sol": 2079,
+        "score": 100
+      },
+      {
+        "file": "/frames/perseverance-2079-mcz-right-e713d5.jpg",
+        "full": "/frames/perseverance-2079-mcz-right-e713d5-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZR0_2079_0851501143_331EBY_N0940000ZCAM10080_1100LMJ01.png",
+        "instrument": "MCZ_RIGHT",
+        "capturedUtc": "2026-12-25T20:31:53.365Z",
+        "receivedUtc": "2026-12-26T04:14:02.000Z",
+        "sol": 2079,
+        "score": 100
+      },
       {
         "file": "/frames/perseverance-2079-supercam-rmi-a47f18.jpg",
         "full": "/frames/perseverance-2079-supercam-rmi-a47f18-full.jpg",
@@ -20,24 +40,44 @@
         "score": 38
       },
       {
-        "file": "/frames/perseverance-2078-mcz-right-802970.jpg",
-        "full": "/frames/perseverance-2078-mcz-right-802970-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/zcam/ZR0_2078_0851414074_973EBY_N0940000ZCAM10079_0630LMJ01.png",
-        "instrument": "MCZ_RIGHT",
-        "capturedUtc": "2026-12-24T20:20:40.667Z",
-        "receivedUtc": "2026-12-25T17:36:03.000Z",
-        "sol": 2078,
+        "file": "/frames/perseverance-2079-navcam-left-140e17.jpg",
+        "full": "/frames/perseverance-2079-navcam-left-140e17-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/ncam/NLG_2079_0851502523_612ECM_N0940000NCAM00520_00_2I4J01.png",
+        "instrument": "NAVCAM_LEFT",
+        "capturedUtc": "2026-12-25T20:54:38.929Z",
+        "receivedUtc": "2026-12-26T04:07:03.000Z",
+        "sol": 2079,
+        "score": 30
+      },
+      {
+        "file": "/frames/perseverance-2079-skycam-a544a1.jpg",
+        "full": "/frames/perseverance-2079-skycam-a544a1-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/meda/WSM_2079_0851481917_000ECM_N0940000MEDA00000_0000LUJ01.png",
+        "instrument": "SKYCAM",
+        "capturedUtc": "2026-12-25T15:11:14.198Z",
+        "receivedUtc": "2026-12-26T04:14:57.000Z",
+        "sol": 2079,
+        "score": 15
+      },
+      {
+        "file": "/frames/perseverance-2079-mcz-left-fbb60b.jpg",
+        "full": "/frames/perseverance-2079-mcz-left-fbb60b-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZL0_2079_0851501143_331ECM_N0940000ZCAM10080_1100LMJ01.png",
+        "instrument": "MCZ_LEFT",
+        "capturedUtc": "2026-12-25T20:31:53.365Z",
+        "receivedUtc": "2026-12-26T04:07:03.000Z",
+        "sol": 2079,
         "score": 100
       },
       {
-        "file": "/frames/perseverance-2078-navcam-left-8c8891.jpg",
-        "full": "/frames/perseverance-2078-navcam-left-8c8891-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/ncam/NLG_2078_0851415151_395ECM_N0940000NCAM00500_00_2I4J01.png",
-        "instrument": "NAVCAM_LEFT",
-        "capturedUtc": "2026-12-24T20:38:26.008Z",
-        "receivedUtc": "2026-12-25T00:43:59.000Z",
-        "sol": 2078,
-        "score": 40
+        "file": "/frames/perseverance-2079-mcz-right-4cf3c3.jpg",
+        "full": "/frames/perseverance-2079-mcz-right-4cf3c3-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZR0_2079_0851501143_331ECM_N0940000ZCAM10080_1100LMJ01.png",
+        "instrument": "MCZ_RIGHT",
+        "capturedUtc": "2026-12-25T20:31:53.365Z",
+        "receivedUtc": "2026-12-26T04:07:03.000Z",
+        "sol": 2079,
+        "score": 100
       },
       {
         "file": "/frames/perseverance-2079-supercam-rmi-e11433.jpg",
@@ -50,84 +90,44 @@
         "score": 38
       },
       {
-        "file": "/frames/perseverance-2078-mcz-right-672f73.jpg",
-        "full": "/frames/perseverance-2078-mcz-right-672f73-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/zcam/ZR0_2078_0851414074_973ECM_N0940000ZCAM10079_0630LMJ01.png",
-        "instrument": "MCZ_RIGHT",
-        "capturedUtc": "2026-12-24T20:20:40.667Z",
-        "receivedUtc": "2026-12-25T17:27:01.000Z",
-        "sol": 2078,
-        "score": 100
-      },
-      {
-        "file": "/frames/perseverance-2078-navcam-left-59ebc5.jpg",
-        "full": "/frames/perseverance-2078-navcam-left-59ebc5-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/ncam/NLG_2078_0851415147_381ECM_N0940000NCAM00500_00_2I4J01.png",
+        "file": "/frames/perseverance-2079-navcam-left-3ea1db.jpg",
+        "full": "/frames/perseverance-2079-navcam-left-3ea1db-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/ncam/NLG_2079_0851502519_612ECM_N0940000NCAM00520_00_2I4J01.png",
         "instrument": "NAVCAM_LEFT",
-        "capturedUtc": "2026-12-24T20:38:21.994Z",
-        "receivedUtc": "2026-12-25T00:43:06.000Z",
-        "sol": 2078,
-        "score": 40
-      },
-      {
-        "file": "/frames/perseverance-2079-supercam-rmi-13b29f.jpg",
-        "full": "/frames/perseverance-2079-supercam-rmi-13b29f-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/scam/LRF_2079_0851499493_469EBY_N0940000SCAM01079_0060I6J01.png",
-        "instrument": "SUPERCAM_RMI",
-        "capturedUtc": "2026-12-25T20:04:08.079Z",
-        "receivedUtc": "2026-12-25T23:49:53.000Z",
+        "capturedUtc": "2026-12-25T20:54:34.929Z",
+        "receivedUtc": "2026-12-26T04:05:55.000Z",
         "sol": 2079,
-        "score": 38
+        "score": 30
       },
       {
-        "file": "/frames/perseverance-2078-mcz-right-d5e2a2.jpg",
-        "full": "/frames/perseverance-2078-mcz-right-d5e2a2-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/zcam/ZR0_2078_0851414061_973EBY_N0940000ZCAM10079_0630LMJ01.png",
-        "instrument": "MCZ_RIGHT",
-        "capturedUtc": "2026-12-24T20:20:27.665Z",
-        "receivedUtc": "2026-12-25T17:36:03.000Z",
+        "file": "/frames/perseverance-2078-skycam-71aabe.jpg",
+        "full": "/frames/perseverance-2078-skycam-71aabe-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/meda/WSM_2078_0851424119_000ECM_N0940000MEDA00000_0000LUJ01.png",
+        "instrument": "SKYCAM",
+        "capturedUtc": "2026-12-24T23:07:53.541Z",
+        "receivedUtc": "2026-12-26T04:15:54.000Z",
         "sol": 2078,
-        "score": 100
+        "score": 15
       },
       {
-        "file": "/frames/perseverance-2078-navcam-left-6323b5.jpg",
-        "full": "/frames/perseverance-2078-navcam-left-6323b5-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/ncam/NLG_2078_0851415142_805ECM_N0940000NCAM00500_00_2I4J01.png",
-        "instrument": "NAVCAM_LEFT",
-        "capturedUtc": "2026-12-24T20:38:17.382Z",
-        "receivedUtc": "2026-12-25T00:53:54.000Z",
-        "sol": 2078,
-        "score": 40
-      },
-      {
-        "file": "/frames/perseverance-2079-supercam-rmi-586426.jpg",
-        "full": "/frames/perseverance-2079-supercam-rmi-586426-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/scam/LRE_2079_0851499493_469ECM_N0940000SCAM01079_0060I6J01.png",
-        "instrument": "SUPERCAM_RMI",
-        "capturedUtc": "2026-12-25T20:04:08.079Z",
-        "receivedUtc": "2026-12-25T23:47:06.000Z",
+        "file": "/frames/perseverance-2079-mcz-left-6a5ada.jpg",
+        "full": "/frames/perseverance-2079-mcz-left-6a5ada-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZL0_2079_0851501061_113EBY_N0940000ZCAM10075_1100LMJ01.png",
+        "instrument": "MCZ_LEFT",
+        "capturedUtc": "2026-12-25T20:31:13.362Z",
+        "receivedUtc": "2026-12-26T04:07:56.000Z",
         "sol": 2079,
-        "score": 38
-      },
-      {
-        "file": "/frames/perseverance-2078-mcz-right-68d6e6.jpg",
-        "full": "/frames/perseverance-2078-mcz-right-68d6e6-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/zcam/ZR0_2078_0851414061_973ECM_N0940000ZCAM10079_0630LMJ01.png",
-        "instrument": "MCZ_RIGHT",
-        "capturedUtc": "2026-12-24T20:20:27.665Z",
-        "receivedUtc": "2026-12-25T17:27:01.000Z",
-        "sol": 2078,
         "score": 100
       },
       {
-        "file": "/frames/perseverance-2078-navcam-left-f2a80b.jpg",
-        "full": "/frames/perseverance-2078-navcam-left-f2a80b-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02078/ids/edr/browse/ncam/NLG_2078_0851415120_350ECM_N0940000NCAM00500_00_2I4J01.png",
-        "instrument": "NAVCAM_LEFT",
-        "capturedUtc": "2026-12-24T20:37:54.926Z",
-        "receivedUtc": "2026-12-25T00:43:06.000Z",
-        "sol": 2078,
-        "score": 40
+        "file": "/frames/perseverance-2079-mcz-right-b33ac7.jpg",
+        "full": "/frames/perseverance-2079-mcz-right-b33ac7-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02079/ids/edr/browse/zcam/ZR0_2079_0851501061_113EBY_N0940000ZCAM10075_1100LMJ01.png",
+        "instrument": "MCZ_RIGHT",
+        "capturedUtc": "2026-12-25T20:31:13.356Z",
+        "receivedUtc": "2026-12-26T04:14:02.000Z",
+        "sol": 2079,
+        "score": 100
       }
     ]
   },
