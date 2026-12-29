@@ -1,14 +1,24 @@
 {
   "perseverance": {
     "sol": 2082,
-    "instrument": "FRONT_HAZCAM_LEFT_A",
-    "capturedUtc": "2026-12-29T02:11:14.092Z",
-    "receivedUtc": "2026-12-29T06:40:05.000Z",
-    "file": "/frames/perseverance-2082-front-hazcam-left-a-e255ec.jpg",
-    "full": "/frames/perseverance-2082-front-hazcam-left-a-e255ec-full.jpg",
-    "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02082/ids/edr/browse/fcam/FLG_2082_0851780716_630ECM_N0940000FHAZ00505_02_1I4J01.png",
-    "credit": "NASA/JPL-Caltech",
+    "instrument": "SKYCAM",
+    "capturedUtc": "2026-12-29T01:46:16.364Z",
+    "receivedUtc": "2026-12-29T14:44:54.000Z",
+    "file": "/frames/perseverance-2082-skycam-8f080d.jpg",
+    "full": "/frames/perseverance-2082-skycam-8f080d-full.jpg",
+    "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02082/ids/edr/browse/meda/WSM_2082_0851779219_000ECM_N0940000MEDA00000_0000LUJ01.png",
+    "credit": "NASA/JPL-Caltech/CAB",
     "recent": [
+      {
+        "file": "/frames/perseverance-2082-skycam-8f080d.jpg",
+        "full": "/frames/perseverance-2082-skycam-8f080d-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02082/ids/edr/browse/meda/WSM_2082_0851779219_000ECM_N0940000MEDA00000_0000LUJ01.png",
+        "instrument": "SKYCAM",
+        "capturedUtc": "2026-12-29T01:46:16.364Z",
+        "receivedUtc": "2026-12-29T14:44:54.000Z",
+        "sol": 2082,
+        "score": 15
+      },
       {
         "file": "/frames/perseverance-2082-front-hazcam-left-a-e255ec.jpg",
         "full": "/frames/perseverance-2082-front-hazcam-left-a-e255ec-full.jpg",
@@ -118,16 +128,6 @@
         "receivedUtc": "2026-12-29T06:40:04.000Z",
         "sol": 2082,
         "score": 10
-      },
-      {
-        "file": "/frames/perseverance-2082-rear-hazcam-left-4550c1.jpg",
-        "full": "/frames/perseverance-2082-rear-hazcam-left-4550c1-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02082/ids/edr/browse/rcam/RLG_2082_0851778961_316ECM_N0940000RHAZ00503_00_2I4J01.png",
-        "instrument": "REAR_HAZCAM_LEFT",
-        "capturedUtc": "2026-12-29T01:42:00.320Z",
-        "receivedUtc": "2026-12-29T06:38:30.000Z",
-        "sol": 2082,
-        "score": 0
       }
     ]
   },
@@ -266,98 +266,98 @@
   "dscovr": {
     "sol": null,
     "instrument": "EPIC",
-    "capturedUtc": "2026-12-23T21:53:26.000Z",
-    "file": "/frames/dscovr-x-epic-faa963.jpg",
-    "full": "/frames/dscovr-x-epic-faa963-full.jpg",
-    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223215815.png",
+    "capturedUtc": "2026-12-27T22:40:10.000Z",
+    "file": "/frames/dscovr-x-epic-dc1cd7.jpg",
+    "full": "/frames/dscovr-x-epic-dc1cd7-full.jpg",
+    "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227224459.png",
     "credit": "NASA / NOAA / DSCOVR EPIC",
     "recent": [
       {
-        "file": "/frames/dscovr-x-epic-faa963.jpg",
-        "full": "/frames/dscovr-x-epic-faa963-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223215815.png",
+        "file": "/frames/dscovr-x-epic-dc1cd7.jpg",
+        "full": "/frames/dscovr-x-epic-dc1cd7-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227224459.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T21:53:26.000Z",
+        "capturedUtc": "2026-12-27T22:40:10.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-96d16b.jpg",
-        "full": "/frames/dscovr-x-epic-96d16b-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223194812.png",
+        "file": "/frames/dscovr-x-epic-8f8c9c.jpg",
+        "full": "/frames/dscovr-x-epic-8f8c9c-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227203457.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T19:43:24.000Z",
+        "capturedUtc": "2026-12-27T20:30:08.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-9d7001.jpg",
-        "full": "/frames/dscovr-x-epic-9d7001-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223173810.png",
+        "file": "/frames/dscovr-x-epic-7244bd.jpg",
+        "full": "/frames/dscovr-x-epic-7244bd-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227182454.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T17:33:21.000Z",
+        "capturedUtc": "2026-12-27T18:20:06.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-9e6506.jpg",
-        "full": "/frames/dscovr-x-epic-9e6506-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223152807.png",
+        "file": "/frames/dscovr-x-epic-2f456a.jpg",
+        "full": "/frames/dscovr-x-epic-2f456a-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227161452.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T15:23:19.000Z",
+        "capturedUtc": "2026-12-27T16:10:03.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-2cbfe0.jpg",
-        "full": "/frames/dscovr-x-epic-2cbfe0-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223131805.png",
+        "file": "/frames/dscovr-x-epic-30dfb0.jpg",
+        "full": "/frames/dscovr-x-epic-30dfb0-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227140449.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T13:13:16.000Z",
+        "capturedUtc": "2026-12-27T14:00:00.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-4aacf0.jpg",
-        "full": "/frames/dscovr-x-epic-4aacf0-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223110803.png",
+        "file": "/frames/dscovr-x-epic-c028a2.jpg",
+        "full": "/frames/dscovr-x-epic-c028a2-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227115447.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T11:03:14.000Z",
+        "capturedUtc": "2026-12-27T11:49:58.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-97f36e.jpg",
-        "full": "/frames/dscovr-x-epic-97f36e-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223085801.png",
+        "file": "/frames/dscovr-x-epic-306f1b.jpg",
+        "full": "/frames/dscovr-x-epic-306f1b-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227094445.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T08:53:12.000Z",
+        "capturedUtc": "2026-12-27T09:39:56.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-c211cc.jpg",
-        "full": "/frames/dscovr-x-epic-c211cc-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223064759.png",
+        "file": "/frames/dscovr-x-epic-660779.jpg",
+        "full": "/frames/dscovr-x-epic-660779-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227073443.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T06:43:10.000Z",
+        "capturedUtc": "2026-12-27T07:29:54.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-4163b3.jpg",
-        "full": "/frames/dscovr-x-epic-4163b3-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223043756.png",
+        "file": "/frames/dscovr-x-epic-8b6a1f.jpg",
+        "full": "/frames/dscovr-x-epic-8b6a1f-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227052441.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T04:33:07.000Z",
+        "capturedUtc": "2026-12-27T05:19:52.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-ff3075.jpg",
-        "full": "/frames/dscovr-x-epic-ff3075-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223022754.png",
+        "file": "/frames/dscovr-x-epic-48607a.jpg",
+        "full": "/frames/dscovr-x-epic-48607a-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227031438.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T02:23:05.000Z",
+        "capturedUtc": "2026-12-27T03:09:50.000Z",
         "sol": null
       },
       {
-        "file": "/frames/dscovr-x-epic-2b36de.jpg",
-        "full": "/frames/dscovr-x-epic-2b36de-full.jpg",
-        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223001751.png",
+        "file": "/frames/dscovr-x-epic-fb06d3.jpg",
+        "full": "/frames/dscovr-x-epic-fb06d3-full.jpg",
+        "sourceUrl": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227010436.png",
         "instrument": "EPIC",
-        "capturedUtc": "2026-12-23T00:13:03.000Z",
+        "capturedUtc": "2026-12-27T00:59:48.000Z",
         "sol": null
       }
     ]
