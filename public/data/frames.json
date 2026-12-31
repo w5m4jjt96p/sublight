@@ -152,13 +152,13 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-bf0878.jpg",
-        "full": "/frames/curiosity-5117-mast-right-bf0878-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750772603470C00_DXXX.jpg",
+        "file": "/frames/curiosity-5118-mast-right-52b12d.jpg",
+        "full": "/frames/curiosity-5118-mast-right-52b12d-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05118/mcam/5118MR1104760042603551C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:31:48.000Z",
-        "receivedUtc": "2026-12-30T15:00:39.000Z",
-        "sol": 5117,
+        "capturedUtc": "2026-12-29T16:06:27.000Z",
+        "receivedUtc": "2026-12-31T05:31:23.000Z",
+        "sol": 5118,
         "score": 10
       },
       {
@@ -172,13 +172,13 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-a9fb69.jpg",
-        "full": "/frames/curiosity-5117-mast-right-a9fb69-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750762603469C00_DXXX.jpg",
+        "file": "/frames/curiosity-5118-mast-right-ced20e.jpg",
+        "full": "/frames/curiosity-5118-mast-right-ced20e-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05118/mcam/5118MR1104760032603550C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:31:36.000Z",
-        "receivedUtc": "2026-12-30T15:00:39.000Z",
-        "sol": 5117,
+        "capturedUtc": "2026-12-29T16:05:52.000Z",
+        "receivedUtc": "2026-12-31T05:31:21.000Z",
+        "sol": 5118,
         "score": 10
       },
       {
@@ -192,13 +192,13 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-140a74.jpg",
-        "full": "/frames/curiosity-5117-mast-right-140a74-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750752603468C00_DXXX.jpg",
+        "file": "/frames/curiosity-5118-mast-right-57978f.jpg",
+        "full": "/frames/curiosity-5118-mast-right-57978f-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05118/mcam/5118MR1104760022603549C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:31:24.000Z",
-        "receivedUtc": "2026-12-30T15:00:38.000Z",
-        "sol": 5117,
+        "capturedUtc": "2026-12-29T16:05:34.000Z",
+        "receivedUtc": "2026-12-31T05:31:20.000Z",
+        "sol": 5118,
         "score": 10
       },
       {
@@ -212,13 +212,13 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-f9895d.jpg",
-        "full": "/frames/curiosity-5117-mast-right-f9895d-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750742603467C00_DXXX.jpg",
+        "file": "/frames/curiosity-5118-mast-right-1cb8cd.jpg",
+        "full": "/frames/curiosity-5118-mast-right-1cb8cd-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05118/mcam/5118MR1104760012603548C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:31:10.000Z",
-        "receivedUtc": "2026-12-30T15:00:38.000Z",
-        "sol": 5117,
+        "capturedUtc": "2026-12-29T16:05:17.000Z",
+        "receivedUtc": "2026-12-31T05:31:19.000Z",
+        "sol": 5118,
         "score": 10
       },
       {
@@ -232,12 +232,12 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-25405e.jpg",
-        "full": "/frames/curiosity-5117-mast-right-25405e-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750732603466C00_DXXX.jpg",
+        "file": "/frames/curiosity-5117-mast-right-1a3f9c.jpg",
+        "full": "/frames/curiosity-5117-mast-right-1a3f9c-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104751542603547C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:30:58.000Z",
-        "receivedUtc": "2026-12-30T15:00:37.000Z",
+        "capturedUtc": "2026-12-28T18:50:39.000Z",
+        "receivedUtc": "2026-12-31T05:31:18.000Z",
         "sol": 5117,
         "score": 10
       },
@@ -252,12 +252,12 @@
         "score": 55
       },
       {
-        "file": "/frames/curiosity-5117-mast-right-730e46.jpg",
-        "full": "/frames/curiosity-5117-mast-right-730e46-full.jpg",
-        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104750722603465C00_DXXX.jpg",
+        "file": "/frames/curiosity-5117-mast-right-96bc27.jpg",
+        "full": "/frames/curiosity-5117-mast-right-96bc27-full.jpg",
+        "sourceUrl": "https://mars.nasa.gov/msl-raw-images/msss/05117/mcam/5117MR1104751532603546C00_DXXX.jpg",
         "instrument": "MAST_RIGHT",
-        "capturedUtc": "2026-12-28T18:30:46.000Z",
-        "receivedUtc": "2026-12-30T15:00:36.000Z",
+        "capturedUtc": "2026-12-28T18:50:27.000Z",
+        "receivedUtc": "2026-12-31T05:31:18.000Z",
         "sol": 5117,
         "score": 10
       }
